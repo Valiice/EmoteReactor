@@ -5,6 +5,7 @@
 [![GitHub License](https://img.shields.io/github/license/Valiice/EmoteReactor?style=flat-square&color=orange)](LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/Valiice/EmoteReactor?style=flat-square)](https://github.com/Valiice/EmoteReactor/issues)
 [![Download Latest Zip](https://img.shields.io/badge/Download-Latest%20Zip-blue?style=flat-square)](https://github.com/Valiice/EmoteReactor/releases/latest/download/EmoteReactor.zip)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/bvsj3ZDWpF)
 
 **EmoteReactor** is a Dalamud plugin for Final Fantasy XIV that automatically performs an emote back when another player performs a specific emote directed at you.
 
